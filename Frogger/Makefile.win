@@ -1,0 +1,64 @@
+# Project: Frogger
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe
+CC       = gcc.exe
+WINDRES  = windres.exe
+OBJ      = Principal/main.o Nucleo/Mapa.o Vista/Renderizador.o Nucleo/Rana.o Nucleo/Auto.o Nucleo/Tronco.o logica/MotorJuego.o logica/Colisiones.o Nucleo/RanaCuevita.o Nucleo/HUD.o Nucleo/Tortuga.o Nucleo/Audio.o Nucleo/EfectoChoque.o
+LINKOBJ  = Principal/main.o Nucleo/Mapa.o Vista/Renderizador.o Nucleo/Rana.o Nucleo/Auto.o Nucleo/Tronco.o logica/MotorJuego.o logica/Colisiones.o Nucleo/RanaCuevita.o Nucleo/HUD.o Nucleo/Tortuga.o Nucleo/Audio.o Nucleo/EfectoChoque.o
+LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc -lopengl32 -lfreeglut -lglu32 -lmingw32 -lSDL2main -lSDL2 -lSDL2_mixer -lsetupapi -lwinmm -limm32 -lole32 -loleaut32 -lversion -lgdi32 -lopengl32 -lglu32
+INCS     = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include"
+CXXINCS  = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++"
+BIN      = Frogger.exe
+CXXFLAGS = $(CXXINCS) -std=c++11
+CFLAGS   = $(INCS) -std=c++11
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+Principal/main.o: Principal/main.cpp
+	$(CPP) -c Principal/main.cpp -o Principal/main.o $(CXXFLAGS)
+
+Nucleo/Mapa.o: Nucleo/Mapa.cpp
+	$(CPP) -c Nucleo/Mapa.cpp -o Nucleo/Mapa.o $(CXXFLAGS)
+
+Vista/Renderizador.o: Vista/Renderizador.cpp
+	$(CPP) -c Vista/Renderizador.cpp -o Vista/Renderizador.o $(CXXFLAGS)
+
+Nucleo/Rana.o: Nucleo/Rana.cpp
+	$(CPP) -c Nucleo/Rana.cpp -o Nucleo/Rana.o $(CXXFLAGS)
+
+Nucleo/Auto.o: Nucleo/Auto.cpp
+	$(CPP) -c Nucleo/Auto.cpp -o Nucleo/Auto.o $(CXXFLAGS)
+
+Nucleo/Tronco.o: Nucleo/Tronco.cpp
+	$(CPP) -c Nucleo/Tronco.cpp -o Nucleo/Tronco.o $(CXXFLAGS)
+
+logica/MotorJuego.o: logica/MotorJuego.cpp
+	$(CPP) -c logica/MotorJuego.cpp -o logica/MotorJuego.o $(CXXFLAGS)
+
+logica/Colisiones.o: logica/Colisiones.cpp
+	$(CPP) -c logica/Colisiones.cpp -o logica/Colisiones.o $(CXXFLAGS)
+
+Nucleo/RanaCuevita.o: Nucleo/RanaCuevita.cpp
+	$(CPP) -c Nucleo/RanaCuevita.cpp -o Nucleo/RanaCuevita.o $(CXXFLAGS)
+
+Nucleo/HUD.o: Nucleo/HUD.cpp
+	$(CPP) -c Nucleo/HUD.cpp -o Nucleo/HUD.o $(CXXFLAGS)
+
+Nucleo/Tortuga.o: Nucleo/Tortuga.cpp
+	$(CPP) -c Nucleo/Tortuga.cpp -o Nucleo/Tortuga.o $(CXXFLAGS)
+
+Nucleo/Audio.o: Nucleo/Audio.cpp
+	$(CPP) -c Nucleo/Audio.cpp -o Nucleo/Audio.o $(CXXFLAGS)
+
+Nucleo/EfectoChoque.o: Nucleo/EfectoChoque.cpp
+	$(CPP) -c Nucleo/EfectoChoque.cpp -o Nucleo/EfectoChoque.o $(CXXFLAGS)

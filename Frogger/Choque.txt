@@ -1,0 +1,17 @@
+_RR_________RR_
+RRR_________RRR
+RRRR_______RRRR
+__R__RRRRR__R__
+____RRRRRRR____
+___RRRRRRRRR___
+___RRRRRRRRR___
+___RR__R__RR___
+___R___R___R___
+___RR_RRR_RR___
+____RRR_RRR____
+___RRRRRRRRR___
+_____RRRRR_____
+__R__R_R_R__R__
+RRRR_______RRRR
+RRR_________RRR
+_RR_________RR_
